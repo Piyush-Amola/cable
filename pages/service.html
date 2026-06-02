@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Services - Super Strength Cables</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+
+  <body class="bg-black text-white min-h-screen flex flex-col">
+    <!-- Header -->
+    <div id="header"></div>
+
+    <!-- Main Content -->
+    <main class="flex-grow">
+      <section class="max-w-7xl mx-auto px-6 py-16">
+        <div class="text-center mb-12">
+          <h1 class="text-4xl md:text-5xl font-bold text-lime-400 mb-4">
+            Our Services
+          </h1>
+
+          <p class="text-gray-300 max-w-2xl mx-auto">
+            We provide professional motorcycle customization, maintenance, spare
+            parts replacement, and complete custom bike building services
+            tailored to your needs.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <!-- Image -->
+          <div>
+            <img
+              src="https://superstrengthcables.in/wp-content/uploads/2020/11/custom-bike-builder-motorcycle.png"
+              alt="Custom Honda Motorcycle"
+              loading="lazy"
+              class="w-full rounded-xl shadow-2xl hover:scale-105 transition duration-300"
+            />
+          </div>
+
+          <!-- Content -->
+          <div>
+            <h2 class="text-3xl font-semibold text-lime-400 mb-6">
+              What We Offer
+            </h2>
+
+            <ul class="space-y-4 text-gray-300">
+              <li class="flex items-center gap-3">
+                <span class="text-lime-400">✓</span>
+                Bike Modification & Customization
+              </li>
+
+              <li class="flex items-center gap-3">
+                <span class="text-lime-400">✓</span>
+                Regular Maintenance & Repair
+              </li>
+
+              <li class="flex items-center gap-3">
+                <span class="text-lime-400">✓</span>
+                Genuine Spare Parts
+              </li>
+
+              <li class="flex items-center gap-3">
+                <span class="text-lime-400">✓</span>
+                Complete Custom Bike Builds
+              </li>
+            </ul>
+
+            <div class="mt-8">
+              <a
+                href="contact.html"
+                class="inline-block bg-lime-400 text-black font-semibold px-8 py-3 rounded-lg hover:bg-white transition duration-300"
+              >
+                LET'S TALK
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section
+        id="stats"
+        class="grid grid-cols-2 md:grid-cols-4 gap-10 text-center py-20"
+      ></section>
+
+      <section
+        id="services"
+        class="max-w-7xl mx-auto px-6 py-16 bg-gray-800 rounded-2xl mt-12 space-y-12"
+      ></section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="footer"></footer>
+
+    <!-- Header Script -->
+    <script src="../javascript/script.js"></script>
+    <script>
+      const servicesContainer = document.getElementById("services");
+      fetch("../data.json")
+        .then((response) => response.json())
+        .then((data) => {
+          data.services_data.forEach((service) => {
+            servicesContainer.innerHTML += `
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+
+          <div class="overflow-hidden rounded-xl shadow-2xl">
+            <img
+              src="${service.image}"
+              alt="${service.title}"
+              class="w-full rounded-xl shadow-2xl hover:scale-105 transition duration-300"
+              loading="lazy"
+            />
+          </div>
+
+          <div>
+            <h2 class="text-3xl font-bold text-lime-400 mb-4">
+              ${service.title}
+            </h2>
+
+            <p class="text-gray-300 leading-relaxed">
+              ${service.description}
+            </p>
+
+            <ul class="mt-6 space-y-3 text-gray-300">
+              ${service.features.map((feature) => `<li>✓ ${feature}</li>`).join("")}
+            </ul>
+
+            <a
+              href="contact.html"
+              class="inline-block mt-8 bg-lime-400 text-black px-6 py-3 rounded-lg font-semibold hover:bg-white transition duration-300"
+            >
+              Get a Quote
+            </a>
+          </div>
+
+        </div>
+      `;
+          });
+        })
+        .catch((error) => console.error("Error loading services:", error));
+    </script>
+  </body>
+</html>

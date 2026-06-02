@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us - Bike Cable</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+
+  <body class="bg-black text-white">
+    <div id="header" class="relative z-20"></div>
+    <section class="relative h-[50vh] flex items-center justify-center">
+      <img
+        src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?w=1600"
+        alt="Bike"
+        class="absolute inset-0 w-full h-full object-cover"
+      />
+
+      <div class="absolute inset-0 bg-black/70"></div>
+
+      <div class="relative z-10 text-center px-6">
+        <h1 class="text-5xl md:text-7xl font-bold uppercase">Contact Us</h1>
+
+        <p class="mt-4 text-lg text-gray-300">We'd love to hear from you.</p>
+      </div>
+    </section>
+
+    <section class="py-20">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="grid lg:grid-cols-2 gap-12">
+          <div>
+            <span class="text-lime-400 uppercase tracking-[4px] font-semibold">
+              Get In Touch
+            </span>
+
+            <h2 class="text-4xl md:text-5xl font-bold mt-4">
+              Let's Talk About Your Bike Cable Needs
+            </h2>
+
+            <p class="text-gray-400 mt-6 leading-relaxed">
+              Whether you need product information, custom cable solutions, or
+              technical support, our team is ready to help.
+            </p>
+
+            <div class="mt-10 space-y-6">
+              <div>
+                <h3 class="text-lime-400 font-bold text-xl">Address</h3>
+                <p class="text-gray-300 mt-2">
+                  Near Shiv Mandir, Jha Jhanpur<br />
+                  Moradabad, Uttar Pradesh - 244001
+                </p>
+              </div>
+
+              <div>
+                <h3 class="text-lime-400 font-bold text-xl">Phone</h3>
+                <p class="text-gray-300 mt-2">+91 98765 43210</p>
+              </div>
+
+              <div>
+                <h3 class="text-lime-400 font-bold text-xl">Email</h3>
+                <p class="text-gray-300 mt-2">info@bikecable.com</p>
+              </div>
+
+              <div>
+                <h3 class="text-lime-400 font-bold text-xl">Working Hours</h3>
+                <p class="text-gray-300 mt-2">
+                  Monday - Saturday: 9:00 AM - 6:00 PM
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-zinc-900 p-8 rounded-3xl">
+            <form id="contactForm" class="space-y-6">
+              <div>
+                <label class="block mb-2 text-gray-300"> Full Name </label>
+
+                <input
+                  type="text"
+                  name="name"
+                  required
+                  class="w-full bg-black border border-zinc-700 rounded-lg px-4 py-3 focus:border-lime-400 outline-none"
+                  placeholder="Enter your name"
+                />
+              </div>
+
+              <div>
+                <label class="block mb-2 text-gray-300"> Email Address </label>
+
+                <input
+                  type="email"
+                  name="email"
+                  required
+                  class="w-full bg-black border border-zinc-700 rounded-lg px-4 py-3 focus:border-lime-400 outline-none"
+                  placeholder="Enter your email"
+                />
+              </div>
+
+              <div>
+                <label class="block mb-2 text-gray-300"> Phone Number </label>
+
+                <input
+                  type="tel"
+                  name="phone"
+                  required
+                  class="w-full bg-black border border-zinc-700 rounded-lg px-4 py-3 focus:border-lime-400 outline-none"
+                  placeholder="Enter your phone number"
+                />
+              </div>
+
+              <div>
+                <label class="block mb-2 text-gray-300"> Message </label>
+
+                <textarea
+                  name="message"
+                  rows="5"
+                  required
+                  class="w-full bg-black border border-zinc-700 rounded-lg px-4 py-3 focus:border-lime-400 outline-none"
+                  placeholder="Write your message..."
+                ></textarea>
+              </div>
+
+              <button
+                type="submit"
+                class="w-full bg-lime-400 text-black font-bold py-4 rounded-lg hover:bg-lime-300 transition"
+              >
+                Send Message
+              </button>
+            </form>
+
+            <p
+              id="successMessage"
+              class="hidden text-lime-400 mt-4 text-center"
+            >
+              Message sent successfully!
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pb-20">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="overflow-hidden rounded-3xl">
+          <!-- <iframe
+            src="https://maps.google.com/maps?q=gurugram&t=&z=13&ie=UTF8&iwloc=&output=embed"
+            class="w-full h-[450px]"
+            allowfullscreen
+            loading="lazy"
+          >
+          </iframe> -->
+          <iframe
+            src="https://maps.google.com/maps?q=Near%20Shiv%20Mandir%2C%20Jha%20Jhanpur%2C%20Moradabad%2C%20Uttar%20Pradesh%20244001&output=embed"
+            alt="map"
+            class="w-full h-[450px]"
+            allowfullscreen
+            loading="lazy"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <div id="footer"></div>
+
+    <script src="../javascript/script.js"></script>
+    <script>
+      emailjs.init("YOUR_PUBLIC_KEY");
+
+      const form = document.getElementById("contactForm");
+      const successMessage = document.getElementById("successMessage");
+
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+
+        emailjs
+          .sendForm("YOUR_SERVICE_ID", "YOUR_TEMPLATE_ID", this)
+          .then(() => {
+            successMessage.classList.remove("hidden");
+            form.reset();
+
+            setTimeout(() => {
+              successMessage.classList.add("hidden");
+            }, 3000);
+          })
+          .catch((error) => {
+            alert("Message failed to send");
+            console.log(error);
+          });
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,210 @@
+{
+  "cables": [
+    {
+      "title": "Throttle Cable",
+      "category": "Engine Control System",
+      "image": "https://m.media-amazon.com/images/I/610UK2qk2aL.jpg",
+      "alt": "Throttle Cable"
+    },
+    {
+      "title": "Clutch Cable",
+      "category": "Transmission Control",
+      "image": "https://5.imimg.com/data5/SELLER/Default/2021/3/RT/LV/CQ/92498374/bike-clutch-cable.jpg",
+      "alt": "Clutch Cable"
+    },
+    {
+      "title": "Brake Cable",
+      "category": "Safety System",
+      "image": "https://static1.industrybuying.com/products/automotive-maintenance-and-lubricants/automotive-brake-system/brake-cable/AUT.BRA.721867943_1695875441366.webp",
+      "alt": "Brake Cable"
+    },
+    {
+      "title": "Motorcycle Wiring Harness",
+      "category": "Electrical System",
+      "image": "https://m.media-amazon.com/images/I/61oR7b8LDjL._AC_UF1000,1000_QL80_.jpg",
+      "alt": "Wiring Harness"
+    },
+    {
+      "title": "Ignition Wiring Set",
+      "category": "Ignition System",
+      "image": "https://m.media-amazon.com/images/I/61XLx8r+yCL._AC_UF1000,1000_QL80_.jpg",
+      "alt": "Ignition Wiring"
+    },
+    {
+      "title": "Speedometer Cable",
+      "category": "Instrument System",
+      "image": "https://m.media-amazon.com/images/I/31Tv0sWmm7L.jpg",
+      "alt": "Speedometer Cable"
+    },
+    {
+      "title": "Battery Wiring Cable",
+      "category": "Power System",
+      "image": "https://m.media-amazon.com/images/I/51R+2g9DUQL._AC_UF1000,1000_QL80_.jpg",
+      "alt": "Battery Cable"
+    },
+    {
+      "title": "Handlebar Switch Wiring",
+      "category": "Control Switch System",
+      "image": "https://m.media-amazon.com/images/I/61aGz3YOntL._AC_UF1000,1000_QL80_.jpg",
+      "alt": "Handlebar Wiring"
+    }
+  ],
+  "team": [
+    {
+      "name": "Amit Sharma",
+      "role": "Production Head ",
+      "image": "https://cdn-icons-png.flaticon.com/512/709/709699.png"
+    },
+    {
+      "name": "Rohit Verma",
+      "role": " Supervisor",
+      "image": "https://cdn-icons-png.flaticon.com/512/709/709699.png"
+    },
+    {
+      "name": "Priya Singh",
+      "role": "Quality Engineer",
+      "image": "https://cdn-icons-png.flaticon.com/512/709/709699.png"
+    },
+    {
+      "name": "Sahil Gupta",
+      "role": "Team Lead",
+      "image": "https://cdn-icons-png.flaticon.com/512/709/709699.png"
+    },
+    {
+      "name": "Arjun Mehta",
+      "role": "Graphic Designer",
+      "image": "https://cdn-icons-png.flaticon.com/512/709/709699.png"
+    },
+    {
+      "name": "Neha",
+      "role": "Marketing Specialist",
+      "image": "https://cdn-icons-png.flaticon.com/512/709/709699.png"
+    }
+  ],
+
+  "logos": [
+    {
+      "image": "https://cdn-icons-png.flaticon.com/512/1048/1048315.png",
+      "alt": "Motorcycle Brake Cable"
+    },
+    {
+      "image": "https://cdn-icons-png.flaticon.com/512/1023/1023656.png",
+      "alt": "Motorcycle Clutch Cable"
+    },
+    {
+      "image": "https://cdn-icons-png.flaticon.com/512/741/741407.png",
+      "alt": "Motorcycle Throttle Cable"
+    },
+    {
+      "image": "https://cdn-icons-png.flaticon.com/512/1982/1982923.png",
+      "alt": "Speedometer Cable"
+    },
+    {
+      "image": "https://cdn-icons-png.flaticon.com/512/3097/3097144.png",
+      "alt": "Motorcycle Control Cable System"
+    }
+  ],
+  "stats": [
+    {
+      "count": 1986,
+      "label": "Years Founded"
+    },
+    {
+      "count": 256,
+      "label": "Projects"
+    },
+    {
+      "count": 128,
+      "label": "Clients"
+    },
+    {
+      "count": 16,
+      "label": "Awards"
+    }
+  ],
+  "footer": {
+    "about": "We specialize in high-performance bike modification, servicing, and custom builds to enhance style, speed, and reliability for every rider.",
+
+    "socials": [
+      {
+        "icon": "fab fa-facebook-f",
+        "link": "https://facebook.com"
+      },
+      {
+        "icon": "fab fa-twitter",
+        "link": "https://twitter.com"
+      },
+      {
+        "icon": "fab fa-instagram",
+        "link": "https://instagram.com"
+      },
+      {
+        "icon": "fab fa-youtube",
+        "link": "https://youtube.com"
+      }
+    ],
+
+    "contact": {
+      "address1": "Near Shiv Mandir, JhaJhanpur",
+      "address2": "Moradabad, Uttar Pradesh - 244001",
+      "phone": "+91 9286094289",
+      "email": "info@superstrengthbikes.com",
+      "gst": "09HBKPD6866F1Z7"
+    },
+
+    "services": [
+      "Accelerator Cable",
+      "Speedometer Cable",
+      "Clutch Cable",
+      "Brake Cable"
+    ],
+
+    "copyright": "Copyright © 2026 superstrengthbikes.com | All Rights Reserved"
+  },
+  "services_data": [
+    {
+      "title": "Bike Cable Distribution",
+      "image": "https://superstrengthcables.in/wp-content/uploads/2020/11/custom-bike-builder-service-1.jpg",
+      "description": "We supply high-quality motorcycle control cables for various bike models, sourced from trusted manufacturers to ensure smooth performance and durability.",
+      "features": [
+        "Clutch, brake, and throttle cables",
+        "Compatible with multiple bike brands",
+        "Wholesale and retail supply",
+        "Durable and long-lasting materials"
+      ]
+    },
+    {
+      "title": "Replacement Bike Cables",
+      "image": "https://superstrengthcables.in/wp-content/uploads/2020/11/custom-bike-builder-service-3.jpg",
+      "description": "Reliable replacement cables for worn-out or damaged motorcycle cables, ensuring a safe and smooth riding experience.",
+      "features": [
+        "Exact-fit replacement cables",
+        "High flexibility and strength",
+        "Smooth throttle and braking response",
+        "Easy installation support"
+      ]
+    },
+    {
+      "title": "Performance Bike Cables",
+      "image": "https://superstrengthcables.in/wp-content/uploads/2020/11/custom-bike-builder-service-2.jpg",
+      "description": "Upgrade your motorcycle with performance-grade cables designed for better control, durability, and responsiveness.",
+      "features": [
+        "Low-friction cable technology",
+        "Enhanced durability",
+        "Improved riding response",
+        "Suitable for performance bikes"
+      ]
+    },
+    {
+      "title": "Custom Bike Cables",
+      "image": "https://superstrengthcables.in/wp-content/uploads/2020/11/custom-bike-builder-service-4.jpg",
+      "description": "We provide custom-made motorcycle cables based on length, model, and specific riding requirements.",
+      "features": [
+        "Custom length cables",
+        "Model-specific fittings",
+        "Bulk supply options",
+        "Quality-tested products"
+      ]
+    }
+  ]
+}

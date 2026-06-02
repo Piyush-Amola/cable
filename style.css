@@ -1,0 +1,24 @@
+body {
+  font-family: "Oswald", sans-serif;
+  background: #000;
+  overflow-x: hidden;
+  font-family: "Oswald", sans-serif;
+  background: #000;
+}
+
+/* Green diagonal blocks */
+.shape {
+  position: absolute;
+  background: rgb(199, 255, 30);
+  transform: skewX(-24deg);
+  z-index: 0;
+}
+.green-shape {
+  clip-path: polygon(15% 0%, 100% 0%, 100% 68%, 85% 100%, 0% 100%);
+}
+/* .shape-change {
+  position: absolute;
+  background: rgb(199, 255, 30);
+  transform: skewX(-24deg);
+  z-index: 0;
+} */

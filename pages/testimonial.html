@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Testimonials - Bike Cable</title>
+
+    <link rel="stylesheet" href="../style.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body class="bg-black text-white">
+    <div id="header" class="relative z-20"></div>
+
+    <div
+      class="max-w-full mx-auto px-4 sm:px-6 lg:px-20 grid grid-cols-1 lg:grid-cols-2 items-center gap-10 lg:gap-14 py-10"
+    >
+      <div
+        class="relative flex justify-center lg:justify-end order-1 lg:order-2"
+      >
+        <div
+          class="absolute w-[320px] h-[320px] bg-lime-400/20 blur-3xl rounded-full"
+        ></div>
+
+        <img
+          src="https://superstrengthcables.in/wp-content/uploads/2020/11/custom-bike-builder-customer-testimonial.png"
+          alt="Bike Cable Customer"
+          class="relative z-20 max-w-[420px] w-full object-contain drop-shadow-2xl"
+        />
+      </div>
+      <div class="order-2 lg:order-1">
+        <span
+          class="text-lime-400 uppercase tracking-[6px] text-xs font-semibold"
+        >
+          Customer Feedback
+        </span>
+
+        <h2
+          class="mt-8 text-white text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight"
+        >
+          “Precision-engineered cables for
+          <span class="text-lime-400">smooth throttle</span>,
+          <span class="text-lime-400">accurate clutch</span>, and
+          <span class="text-lime-400">reliable braking</span> performance.”
+        </h2>
+
+        <div class="mt-8 flex flex-wrap gap-2 sm:gap-3">
+          <span
+            class="px-3 py-1 bg-white/5 border border-white/10 text-gray-300 text-xs rounded-full"
+          >
+            🔧 High Durability
+          </span>
+          <span
+            class="px-3 py-1 bg-white/5 border border-white/10 text-gray-300 text-xs rounded-full"
+          >
+            🇮🇳 Made for Indian Roads
+          </span>
+          <span
+            class="px-3 py-1 bg-white/5 border border-white/10 text-gray-300 text-xs rounded-full"
+          >
+            ⚡ Smooth Response
+          </span>
+
+          <h3
+            class="mt-10 text-white text-2xl lg:text-3xl font-semibold tracking-wide"
+          >
+            Trusted by Riders Nationwide
+          </h3>
+
+          <p class="text-gray-400 mt-3 max-w-md leading-relaxed">
+            Verified customers across India rely on our throttle, clutch, and
+            brake cables for consistent performance in all riding conditions.
+          </p>
+        </div>
+        <div class="mt-8">
+          <button
+            onclick="
+              document
+                .getElementById('reviews')
+                .scrollIntoView({ behavior: 'smooth' })
+            "
+            class="px-6 py-3 bg-lime-400 text-black font-semibold rounded-full hover:bg-lime-300 transition"
+          >
+            Read Reviews
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <section class="py-24 bg-gradient-to-b from-zinc-950 to-black text-center">
+      <div class="max-w-6xl mx-auto px-6">
+        <p class="text-lime-400 uppercase tracking-[6px] text-xs">
+          Trusted by Riders Nationwide
+        </p>
+
+        <h1 class="text-5xl md:text-6xl font-bold mt-6 uppercase">
+          Real Feedback From Real Riders
+        </h1>
+
+        <p class="text-gray-500 mt-6 max-w-2xl mx-auto">
+          Our cables are tested on real roads.
+        </p>
+
+        <div class="mt-10">
+          <div class="text-6xl font-bold">4.7</div>
+          <div class="text-lime-400 mt-2">★★★★★</div>
+          <p class="text-gray-500 text-sm mt-1">Based on 300+ reviews</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-10 border-y border-zinc-900">
+      <div
+        class="max-w-6xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 text-center gap-6"
+      >
+        <div>
+          <div class="text-lime-400 text-xl font-bold">4.8</div>
+          <p class="text-gray-400 text-sm">Facebook</p>
+        </div>
+        <div>
+          <div class="text-lime-400 text-xl font-bold">4.7</div>
+          <p class="text-gray-400 text-sm">Google</p>
+        </div>
+        <div>
+          <div class="text-lime-400 text-xl font-bold">4.6</div>
+          <p class="text-gray-400 text-sm">Yelp</p>
+        </div>
+        <div>
+          <div class="text-lime-400 text-xl font-bold">4.7</div>
+          <p class="text-gray-400 text-sm">Trustpilot</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-10">
+      <div class="max-w-3xl mx-auto px-6">
+        <input
+          id="searchInput"
+          type="text"
+          placeholder="Search reviews (clutch, brake, throttle...)"
+          class="w-full px-5 py-4 rounded-xl bg-zinc-900 border border-zinc-800 focus:border-lime-400 outline-none"
+        />
+      </div>
+    </section>
+
+    <section class="pb-24" id="reviews">
+      <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-8">
+        <div
+          class="testimonial bg-zinc-900/60 p-6 rounded-2xl border border-zinc-800"
+        >
+          <div class="flex items-center gap-4">
+            <img
+              class="w-12 h-12 rounded-full"
+              src="https://i.pravatar.cc/100?img=12"
+              alt="user"
+            />
+            <div>
+              <h3 class="font-bold">Tony Rush</h3>
+              <p class="text-lime-400 text-sm">★★★★★</p>
+            </div>
+          </div>
+          <p class="text-gray-400 mt-4">
+            Throttle cable feels extremely smooth and precise.
+          </p>
+          <p class="text-xs text-gray-500 mt-4">
+            Verified Buyer • Delhi • Pulsar 150
+          </p>
+        </div>
+
+        <div
+          class="testimonial bg-zinc-900/60 p-6 rounded-2xl border border-zinc-800"
+        >
+          <div class="flex items-center gap-4">
+            <img
+              class="w-12 h-12 rounded-full"
+              src="https://i.pravatar.cc/100?img=32"
+              alt="user"
+            />
+            <div>
+              <h3 class="font-bold">Mia Alicia</h3>
+              <p class="text-lime-400 text-sm">★★★★☆</p>
+            </div>
+          </div>
+          <p class="text-gray-400 mt-4">
+            Clutch cable quality is excellent in city traffic.
+          </p>
+          <p class="text-xs text-gray-500 mt-4">
+            Verified Buyer • Mumbai • Royal Enfield
+          </p>
+        </div>
+
+        <div class="testimonial bg-zinc-900 p-6 rounded-2xl">
+          <h3 class="text-lime-400 font-bold">Rahul Sharma</h3>
+          <p class="text-gray-400 mt-2">
+            Brake cable performance is strong even at high speed.
+          </p>
+          <p class="text-xs text-gray-500 mt-3">
+            Verified • Jaipur • Yamaha FZ
+          </p>
+        </div>
+
+        <div class="testimonial bg-zinc-900 p-6 rounded-2xl">
+          <h3 class="text-lime-400 font-bold">Aman Verma</h3>
+          <p class="text-gray-400 mt-2">
+            Installation was easy and quality feels premium.
+          </p>
+          <p class="text-xs text-gray-500 mt-3">
+            Verified • Gurgaon • RE Classic 350
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <div id="footer"></div>
+
+    <script src="../javascript/script.js"></script>
+
+    <script>
+      const searchInput = document.getElementById("searchInput");
+      const testimonials = document.querySelectorAll(".testimonial");
+
+      searchInput.addEventListener("input", function () {
+        const value = this.value.toLowerCase();
+
+        testimonials.forEach((item) => {
+          const match = item.innerText.toLowerCase().includes(value);
+          item.style.display = match ? "" : "none";
+        });
+      });
+    </script>
+  </body>
+</html>
